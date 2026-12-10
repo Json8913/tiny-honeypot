@@ -14,6 +14,6 @@ Keep the bind address at `127.0.0.1` for the demo. To run the automated check, u
 
 A page request returns HTTP 200 and a sample form submission returns HTTP 401. The [demo walkthrough](docs/DEMO.md) shows both responses and their log entries.
 
-## What I'd improve
+## Triage
 
-Add filters to the event viewer and handle malformed requests more clearly.
+The [honeypot event triage guide](docs/triage.md) explains the event fields, evidence handling, privacy considerations, and follow-up checks.
