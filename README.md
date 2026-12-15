@@ -1,5 +1,7 @@
 # Tiny HTTP Honeypot
 
+[![Tests](https://github.com/Json8913/tiny-honeypot/actions/workflows/tests.yml/badge.svg?branch=main)](https://github.com/Json8913/tiny-honeypot/actions/workflows/tests.yml)
+
 I built a Python HTTP decoy that serves a fictional portal and logs request metadata. The log includes the request path and body size. Form values are discarded.
 
 ## Run it
